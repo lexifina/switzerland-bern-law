@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T08:34:30Z",
+ "generated": "2026-11-29T06:58:19Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
@@ -14,22 +14,22 @@
    },
    "census": {
     "checked": 102,
-    "current": 708,
+    "current": 706,
     "gone": 1,
     "held": 710,
     "not_at_source": 0,
     "out_of_scope": 3,
-    "pending": 1,
+    "pending": 3,
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261128T055529Z",
+   "check_id": "ch-lexwork-bern-20261129T054619Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-11-28T05:59:19Z",
+   "finished": "2026-11-29T05:51:56Z",
    "flags": [],
-   "gap": 4,
+   "gap": 7,
    "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 102 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
@@ -37,13 +37,15 @@
     "changed": [],
     "removed": []
    },
-   "requests": 216,
+   "requests": 314,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
-     "641.1"
+     "723.13",
+     "731.2-1",
+     "815.21"
     ],
     "removed": [
      "152.040.2"
@@ -51,13 +53,13 @@
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-11-28T05:55:29Z",
+   "started": "2026-11-29T05:46:19Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 1,
+    "nothing_new": 3,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -72,7 +74,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 102,
-    "versions_checked": 221,
+    "versions_checked": 322,
     "versions_differ": 0
    }
   }
