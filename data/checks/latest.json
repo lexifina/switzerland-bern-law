@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:58:19Z",
+ "generated": "2026-11-30T07:03:54Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
@@ -14,22 +14,27 @@
    },
    "census": {
     "checked": 102,
-    "current": 706,
+    "current": 708,
     "gone": 1,
     "held": 710,
     "not_at_source": 0,
     "out_of_scope": 3,
-    "pending": 3,
+    "pending": 1,
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261129T054619Z",
+   "check_id": "ch-lexwork-bern-20261130T055021Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-11-29T05:51:56Z",
-   "flags": [],
-   "gap": 7,
+   "finished": "2026-11-30T06:01:53Z",
+   "flags": [
+    {
+     "detail": "1 of 400 texts differ from the source",
+     "flag": "verify-differ"
+    }
+   ],
+   "gap": 14,
    "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 102 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
@@ -37,15 +42,13 @@
     "changed": [],
     "removed": []
    },
-   "requests": 314,
+   "requests": 400,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
-     "723.13",
-     "731.2-1",
-     "815.21"
+     "922.63"
     ],
     "removed": [
      "152.040.2"
@@ -53,13 +56,13 @@
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-11-29T05:46:19Z",
+   "started": "2026-11-30T05:50:21Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 3,
+    "nothing_new": 1,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -67,15 +70,17 @@
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [],
+    "examples": [
+     "841.311 (841-311-ev-elg): 2026-01-01"
+    ],
     "held": 710,
     "method": "each act compared this check (102 of 710: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.belex.sites.be.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
-    "ok": true,
+    "ok": false,
     "swept": 102,
-    "versions_checked": 322,
-    "versions_differ": 0
+    "versions_checked": 400,
+    "versions_differ": 1
    }
   }
  },
