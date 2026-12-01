@@ -3,3 +3,4 @@
 2 …
 3 Der Geltungsbereich der gewährten Erleichterungen beschränkt sich in der Regel auf das Gemeindegebiet der Bewilligungsgemeinde. Ein darüber hinausgehender Geltungsumfang ist im Einzelfall durch die Bewilligungsnehmerin oder den Bewilligungsnehmer abzuklären.
 4 Es besteht kein Anspruch auf die Erteilung von Parkierungserleichterungen für die medizinische Versorgung von Patientinnen und Patienten in deren Haushalt.
+16 Über den Gemeingebrauch hinausgehende Inanspruchnahme der Strasse
