@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-30 06:01 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 400 Adressen gelesen; 0 hinzugefügt, 1 geändert, 1 entfernt; Änderungen gefunden; 14 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-01 06:10 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 277 Adressen gelesen; 0 hinzugefügt, 0 geändert, 1 entfernt; Änderungen gefunden; 5 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Bern: Systematische Sammlung (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | täglich | 2026-11-30 06:01 UTC | Änderungen gefunden | beobachtet |
+| [Bern: Systematische Sammlung (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | täglich | 2026-12-01 06:10 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 05:58](checks/2026-12.md#ch-lexwork-bern-20261201t055859z) | lexwork-bern | 277 | 0 | 0 | 1 | 5 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-30 05:50](checks/2026-11.md#ch-lexwork-bern-20261130t055021z) | lexwork-bern | 400 | 0 | 1 | 1 | 14 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-29 05:46](checks/2026-11.md#ch-lexwork-bern-20261129t054619z) | lexwork-bern | 314 | 0 | 3 | 1 | 7 (0) | Änderungen gefunden | — |
 | [2026-11-28 05:55](checks/2026-11.md#ch-lexwork-bern-20261128t055529z) | lexwork-bern | 216 | 0 | 1 | 1 | 4 (0) | Änderungen gefunden | — |
