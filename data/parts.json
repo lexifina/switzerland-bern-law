@@ -779,6 +779,12 @@
     "945-4-1-gsk"
    ],
    "sha256": "469e97ebcd2b4928964e9142ff08d3a22aad1e682af507ee0f3c48b85dc10484"
+  },
+  "95-watch-20261202-001.json": {
+   "acts": [
+    "152-221-191-organisationsverordnung-bvd-orv-bvd"
+   ],
+   "sha256": "84777596de5e3f33e3424d352b7cab295256e934cc4d219eb66ea8e0325c5469"
   }
  },
  "schema": 1
