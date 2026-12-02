@@ -1,6 +1,6 @@
 # How this repository was made (Bern)
 
-This file is written by the build on 2026-11-26, the day the source data was retrieved.
+This file is written by the build on 2026-12-02, the day the source data was retrieved.
 
 ## Sources
 
@@ -199,7 +199,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `152-221-171-1-deldv-fin` | Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion | 3 | 2009-02-01 to 2021-10-01 |
 | `152-221-181-organisationsverordnung-bkd-orv-bkd` | Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion | 8 | 2015-08-01 to 2023-01-01 |
 | `152-221-181-1-deldv-bkd` | Direktionsverordnung über die Delegation von Befugnissen der Bildungs- und Kulturdirektion | 2 | 2008-08-01 to 2022-11-01 |
-| `152-221-191-organisationsverordnung-bvd-orv-bvd` | Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion | 8 | 2015-01-01 to 2026-09-01 |
+| `152-221-191-organisationsverordnung-bvd-orv-bvd` | Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion | 9 | 2015-01-01 to 2026-12-01 |
 | `152-221-191-1-deldv-bvd` | Direktionsverordnung über die Delegation von Befugnissen der Bau- und Verkehrsdirektion | 3 | 2015-01-01 to 2020-01-01 |
 | `152-256` | Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen | 1 | 2011-01-01 to 2011-01-01 |
 | `152-321-2-rstsv` | Verordnung über die Stellvertretung der Regierungsstatthalterinnen und Regierungsstatthalter | 2 | 2010-01-01 to 2020-11-01 |
@@ -725,21 +725,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `945-4` | Grossratsbeschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) | 2 | 2006-01-01 to 2020-09-01 |
 | `945-4-1-gsk` | Gesamtschweizerisches Geldspielkonkordat | 2 | 2006-01-01 to 2021-01-01 |
 
-The build made 1579 commits:
+The build made 1580 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 336 | baseline texts where the record starts |
-| 1243 | named laws, court decisions and treaties |
+| 1244 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 5 commits on the branch `zukunft`: laws not yet in force on 2026-11-26.
+- 5 commits on the branch `zukunft`: laws not yet in force on 2026-12-02.
 - 10 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 2454 laws in the record.
-- 3334 tags.
+- 2455 laws in the record.
+- 3336 tags.
 
 ## Dates
 
@@ -751,7 +751,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `644300e6872057fcf82d264b36c980988ef4b6ee24198e38663b480cc784ad3c` (24556518 bytes).
+- Corpus: sha256 `fd16fda7a0db8e1af6b7eabca19b269dfb1cad2211577bedf0da3fcecdab8495` (24605153 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
