@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bern only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 06:10 UTC, Bern: systematic collection (www.belex.sites.be.ch): 277 addresses read; 0 added, 0 changed, 1 removed; changes found; 5 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-02 05:54 UTC, Bern: systematic collection (www.belex.sites.be.ch): 379 addresses read; 0 added, 1 changed, 1 removed; changes found; 6 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Bern: systematic collection (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | daily | 2026-12-01 06:10 UTC | changes found | watched |
+| [Bern: systematic collection (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | daily | 2026-12-02 05:54 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 05:47](checks/2026-12.md#ch-lexwork-bern-20261202t054700z) | lexwork-bern | 379 | 0 | 1 | 1 | 6 (0) | changes found `verify-differ` | [2](https://github.com/lexifina/switzerland-bern-law/compare/5f33dbd58288...dd4cd1aede07) |
 | [2026-12-01 05:58](checks/2026-12.md#ch-lexwork-bern-20261201t055859z) | lexwork-bern | 277 | 0 | 0 | 1 | 5 (0) | changes found `verify-differ` | — |
 | [2026-11-30 05:50](checks/2026-11.md#ch-lexwork-bern-20261130t055021z) | lexwork-bern | 400 | 0 | 1 | 1 | 14 (0) | changes found `verify-differ` | — |
 | [2026-11-29 05:46](checks/2026-11.md#ch-lexwork-bern-20261129t054619z) | lexwork-bern | 314 | 0 | 3 | 1 | 7 (0) | changes found | — |
