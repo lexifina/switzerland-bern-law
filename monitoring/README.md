@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-03 05:49 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 111 Adressen gelesen; 0 hinzugefügt, 0 geändert, 1 entfernt; Änderungen gefunden; 16 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-04 05:51 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 111 Adressen gelesen; 0 hinzugefügt, 0 geändert, 1 entfernt; Änderungen gefunden; 2 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Bern: Systematische Sammlung (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | täglich | 2026-12-03 05:49 UTC | Änderungen gefunden | beobachtet |
+| [Bern: Systematische Sammlung (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | täglich | 2026-12-04 05:51 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 05:48](checks/2026-12.md#ch-lexwork-bern-20261204t054855z) | lexwork-bern | 111 | 0 | 0 | 1 | 2 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-12-03 05:47](checks/2026-12.md#ch-lexwork-bern-20261203t054736z) | lexwork-bern | 111 | 0 | 0 | 1 | 16 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-12-02 05:47](checks/2026-12.md#ch-lexwork-bern-20261202t054700z) | lexwork-bern | 379 | 0 | 1 | 1 | 6 (0) | Änderungen gefunden `verify-differ` | [2](https://github.com/lexifina/switzerland-bern-law/compare/5f33dbd58288...dd4cd1aede07) |
 | [2026-12-01 05:58](checks/2026-12.md#ch-lexwork-bern-20261201t055859z) | lexwork-bern | 277 | 0 | 0 | 1 | 5 (0) | Änderungen gefunden `verify-differ` | — |
