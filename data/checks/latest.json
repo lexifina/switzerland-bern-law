@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:28:58Z",
+ "generated": "2026-12-05T06:22:30Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261204T054855Z",
+   "check_id": "ch-lexwork-bern-20261205T054624Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-12-04T05:51:12Z",
+   "finished": "2026-12-05T05:48:39Z",
    "flags": [
     {
-     "detail": "1 of 329 texts differ from the source",
+     "detail": "1 of 230 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 2,
+   "gap": 4,
    "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 103 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
@@ -54,7 +54,7 @@
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-12-04T05:48:55Z",
+   "started": "2026-12-05T05:46:24Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -77,7 +77,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 103,
-    "versions_checked": 329,
+    "versions_checked": 230,
     "versions_differ": 1
    }
   }
