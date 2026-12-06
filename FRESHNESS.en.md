@@ -8,8 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Bern: systematic collection (www.belex.sites.be.ch) · `switzerland/bern/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 05:48 UTC**.
-- Acts held here: 710; current at the source: 709; changed at the source since the version held here: 0; no longer at the source: 1.
+- The official source last read and every act held here checked against it: **2026-12-06 05:58 UTC**.
+- Acts held here: 710; current at the source: 707; changed at the source since the version held here: 2; no longer at the source: 1.
 - Compared with the source in this read: 103 of the 710 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 4 (held by a check: 1, in force later: 3); with no reason: 0.
 

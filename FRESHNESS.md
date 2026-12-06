@@ -8,8 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Bern: Systematische Sammlung (www.belex.sites.be.ch) · `switzerland/bern/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-05 05:48 UTC**.
-- Vorschriften hier: 710; aktuell gegenüber der Quelle: 709; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 1.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-06 05:58 UTC**.
+- Vorschriften hier: 710; aktuell gegenüber der Quelle: 707; an der Quelle geändert seit der Fassung hier: 2; nicht mehr an der Quelle: 1.
 - In diesem Lesen mit der Quelle verglichen: 103 der 710 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
 - Nicht veröffentlicht: 4 (von einer Prüfung zurückgehalten: 1, tritt später in Kraft: 3); ohne Grund: 0.
 
