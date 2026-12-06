@@ -16609,7 +16609,7 @@
      "text_as_of": null,
      "units": 102,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111/versions/378",
-     "sha256": "251bbcd2de9972f7941ace09da8901996c88f9aeadf24625139c56e80e215680"
+     "sha256": "12efc6fba6ef9824c8619aab53fdaaaf51eadc0f38694addf52c79b0a054e246"
     },
     {
      "from": "2016-05-01",
@@ -16618,7 +16618,7 @@
      "text_as_of": null,
      "units": 103,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111/versions/1005",
-     "sha256": "c4d511eaa898a59644fa59a208211110202bd76559c9f7a27306e029a4578be0"
+     "sha256": "498d5c6ba274aeb52ea435aaebc93bb0c8aed6a1a5ca293f2d26e098fcaf4e08"
     },
     {
      "from": "2016-07-01",
@@ -16627,7 +16627,7 @@
      "text_as_of": null,
      "units": 103,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111/versions/1070",
-     "sha256": "4c6ecd47e7123f01f13f4a048620f7cadf6268c58a546bf601614274b8fa01df"
+     "sha256": "d1975093ed0e370aa0104905ad5d0947305991803bfb9c8d045887ac34fb074c"
     },
     {
      "from": "2021-04-01",
@@ -16636,7 +16636,7 @@
      "text_as_of": null,
      "units": 103,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111/versions/2235",
-     "sha256": "af6a82daf24defa09e7fd4625539d7c2863ab88b20485c69627e2f789f3b25e2"
+     "sha256": "da81f7e2102757ce4013d972d297a61b201da1e0eee8187a11aee1a4c4aabf93"
     },
     {
      "from": "2022-01-01",
@@ -16645,16 +16645,25 @@
      "text_as_of": null,
      "units": 101,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111/versions/2445",
-     "sha256": "adc569110b06cb1a67f00e5fa18375bcbc4359d44079267df8df0a06a27a3116"
+     "sha256": "2c7143e171ff181cb61c17a35144741eda4c3ad15e3914961be03caee3e0ab24"
     },
     {
      "from": "2023-03-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 101,
+     "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111/versions/2796",
+     "sha256": "197799b504380dd1690427e61eb8b1aa8a25e4bf59d27fc0adaa3729b3787386"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 101,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/761.111",
-     "sha256": "85ea7136fc29774c4a86b0acbc458e11aa9942ab27380eade557bdecfcf37f9d"
+     "sha256": "0d5e837c475eaa7b21a83b5454498039ab8a83d00e44a6265fc70ca04c8496e2"
     }
    ]
   },
@@ -16732,7 +16741,7 @@
      "text_as_of": null,
      "units": 21,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/762.412/versions/576",
-     "sha256": "54921c257a6b738689363c15371033f930dcfb7d28cb0918944cd31f4d0b580d"
+     "sha256": "6b61de7ccc2ac7778fafa7e95c989bb3363054875ce10ad00c5653b0dce3aa8d"
     },
     {
      "from": "2021-11-01",
@@ -16741,16 +16750,25 @@
      "text_as_of": null,
      "units": 22,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/762.412/versions/2387",
-     "sha256": "7703056fa1f8b938300b6299858e828e882cdd7e29d7f976efe624f1722ae260"
+     "sha256": "a109b1e0411d1125a68acc4fb2972a4164535aef198749828ac98e46f64d374a"
     },
     {
      "from": "2022-02-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 22,
+     "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/762.412/versions/2454",
+     "sha256": "2a1cc5685d6c92b31e2db6f4788db893c0bbbd9dd7449cf53d411ea55e00f208"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 22,
+     "units": 23,
      "source_url": "https://www.belex.sites.be.ch/api/de/texts_of_law/762.412",
-     "sha256": "0ec3fd2e3e9fc93a7fabfc181b8fe2e4312a55e657fb3db0573d48ac615e4d08"
+     "sha256": "9a6b9eb38a8761e8f666de28821dcc7a5a3164e23e223fb81d1852d18d0e9691"
     }
    ]
   },

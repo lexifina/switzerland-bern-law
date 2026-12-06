@@ -785,6 +785,13 @@
     "152-221-191-organisationsverordnung-bvd-orv-bvd"
    ],
    "sha256": "84777596de5e3f33e3424d352b7cab295256e934cc4d219eb66ea8e0325c5469"
+  },
+  "95-watch-20261206-001.json": {
+   "acts": [
+    "761-111-strvv",
+    "762-412-angebotsverordnung-agv"
+   ],
+   "sha256": "e1fb51f09e5c3be86e6e74e6e504dc3ccbfbdf4f26dc6532866302f05d27de9d"
   }
  },
  "schema": 1

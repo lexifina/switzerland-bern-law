@@ -1,6 +1,6 @@
 # How this repository was made (Bern)
 
-This file is written by the build on 2026-12-02, the day the source data was retrieved.
+This file is written by the build on 2026-12-06, the day the source data was retrieved.
 
 ## Sources
 
@@ -429,10 +429,10 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `751-111-1-wbv` | Wasserbauverordnung | 4 | 2015-01-01 to 2025-01-01 |
 | `752-321-1-wvv` | Wasserversorgungsverordnung | 2 | 2009-01-01 to 2020-01-01 |
 | `752-467-vwo` | Verordnung über die Wasserentnahmen aus Oberflächengewässern | 2 | 2010-01-01 to 2020-08-01 |
-| `761-111-strvv` | Strassenverkehrsverordnung | 6 | 2012-01-01 to 2023-03-01 |
+| `761-111-strvv` | Strassenverkehrsverordnung | 7 | 2012-01-01 to 2026-12-01 |
 | `761-611-1-bsfv` | Verordnung über die Besteuerung der Strassenfahrzeuge und den Bezug von Forderungen durch das Strassenverkehrs- und Schifffahrtsamt | 4 | 2013-10-28 to 2026-09-01 |
 | `761-612-1-bpv` | Verordnung über die Bewirtschaftung der Parkplätze des Kantons | 1 | 2005-01-01 to 2005-01-01 |
-| `762-412-angebotsverordnung-agv` | Verordnung über das Angebot im öffentlichen Verkehr | 3 | 2015-01-01 to 2022-02-01 |
+| `762-412-angebotsverordnung-agv` | Verordnung über das Angebot im öffentlichen Verkehr | 4 | 2015-01-01 to 2026-12-01 |
 | `762-413-rvkv` | Verordnung über die regionalen Verkehrskonferenzen | 11 | 2015-01-01 to 2026-01-01 |
 | `762-415-kbv` | Verordnung über die Beiträge der Gemeinden an die Kosten des öffentlichen Verkehrs | 3 | 2015-01-01 to 2023-12-01 |
 | `764-2-ptv` | Personentransportverordnung | 1 | 2015-01-01 to 2015-01-01 |
@@ -725,21 +725,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `945-4` | Grossratsbeschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) | 2 | 2006-01-01 to 2020-09-01 |
 | `945-4-1-gsk` | Gesamtschweizerisches Geldspielkonkordat | 2 | 2006-01-01 to 2021-01-01 |
 
-The build made 1580 commits:
+The build made 1582 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 336 | baseline texts where the record starts |
-| 1244 | named laws, court decisions and treaties |
+| 1246 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 5 commits on the branch `zukunft`: laws not yet in force on 2026-12-02.
+- 5 commits on the branch `zukunft`: laws not yet in force on 2026-12-06.
 - 10 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 2455 laws in the record.
-- 3336 tags.
+- 2456 laws in the record.
+- 3339 tags.
 
 ## Dates
 
@@ -751,7 +751,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `fd16fda7a0db8e1af6b7eabca19b269dfb1cad2211577bedf0da3fcecdab8495` (24605153 bytes).
+- Corpus: sha256 `fbeef53262266c8ff6b283e7fbaf5ae9bedf5c00036a31c87331c4ce70a63d4b` (24772917 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
