@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:32:11Z",
+ "generated": "2026-12-07T06:27:34Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
@@ -13,93 +13,73 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 103,
-    "current": 707,
+    "checked": 102,
+    "current": 709,
     "gone": 1,
     "held": 710,
     "not_at_source": 0,
     "out_of_scope": 3,
-    "pending": 2,
+    "pending": 0,
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261206T055549Z",
-   "commits": {
-    "count": 3,
-    "from": "4010f677d5c3db6eed2c4fa7c81e8cf5d3e86609",
-    "to": "780de66ffc15f196f2fe155d552c46ba2356e5d4"
-   },
+   "check_id": "ch-lexwork-bern-20261207T054947Z",
+   "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-12-06T05:58:45Z",
+   "finished": "2026-12-07T05:52:08Z",
    "flags": [
     {
-     "detail": "1 of 345 texts differ from the source",
+     "detail": "2 of 395 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 4,
-   "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 103 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 13,
+   "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 102 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [
-     "761.111",
-     "762.412"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 113,
+   "requests": 111,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "761.111",
-     "762.412"
-    ],
+    "changed": [],
     "removed": [
      "152.040.2"
     ]
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-12-06T05:55:49Z",
+   "started": "2026-12-07T05:49:47Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 2,
-     "corrections": null,
-     "extended_acts": [
-      "761-111-strvv",
-      "762-412-angebotsverordnung-agv"
-     ],
-     "new_acts": []
-    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [
-     "95-watch-20261206-001.json"
-    ],
+    "parts": [],
     "pdf_only": 0,
-    "re_read": 2,
+    "re_read": 0,
     "unreadable": 0
    },
    "verify": {
     "cycle_days": 7,
     "examples": [
-     "841.311 (841-311-ev-elg): 2026-01-01"
+     "841.311 (841-311-ev-elg): 2026-01-01",
+     "862.71-1 (862-71-1-ivse): 2020-06-01"
     ],
     "held": 710,
-    "method": "each act compared this check (103 of 710: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.belex.sites.be.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (102 of 710: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.belex.sites.be.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 103,
-    "versions_checked": 345,
-    "versions_differ": 1
+    "swept": 102,
+    "versions_checked": 395,
+    "versions_differ": 2
    }
   }
  },
