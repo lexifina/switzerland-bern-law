@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:27:34Z",
+ "generated": "2026-12-08T06:31:34Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 102,
+    "checked": 104,
     "current": 709,
     "gone": 1,
     "held": 710,
@@ -23,26 +23,26 @@
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261207T054947Z",
+   "check_id": "ch-lexwork-bern-20261208T055229Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-12-07T05:52:08Z",
+   "finished": "2026-12-08T05:54:43Z",
    "flags": [
     {
-     "detail": "2 of 395 texts differ from the source",
+     "detail": "2 of 326 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 13,
-   "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 102 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 6,
+   "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 104 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 111,
+   "requests": 112,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -54,7 +54,7 @@
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-12-07T05:49:47Z",
+   "started": "2026-12-08T05:52:29Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -73,12 +73,12 @@
      "862.71-1 (862-71-1-ivse): 2020-06-01"
     ],
     "held": 710,
-    "method": "each act compared this check (102 of 710: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.belex.sites.be.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (104 of 710: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.belex.sites.be.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 102,
-    "versions_checked": 395,
+    "swept": 104,
+    "versions_checked": 326,
     "versions_differ": 2
    }
   }
