@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:31:34Z",
+ "generated": "2026-12-09T16:22:41Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261208T055229Z",
+   "check_id": "ch-lexwork-bern-20261209T154718Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-12-08T05:54:43Z",
+   "finished": "2026-12-09T15:49:32Z",
    "flags": [
     {
-     "detail": "2 of 326 texts differ from the source",
+     "detail": "2 of 352 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 112,
+   "requests": 113,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -54,7 +54,7 @@
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-12-08T05:52:29Z",
+   "started": "2026-12-09T15:47:18Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -78,7 +78,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 104,
-    "versions_checked": 326,
+    "versions_checked": 352,
     "versions_differ": 2
    }
   }
