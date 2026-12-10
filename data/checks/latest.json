@@ -1,12 +1,14 @@
 {
- "generated": "2026-12-09T16:22:41Z",
+ "generated": "2026-12-10T00:53:53Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
+    "examples": [
+     "430.210.141.1: 94% of the held version's words found in the collection's PDF"
+    ],
+    "match_neither": 1,
+    "match_new": 4,
     "match_old": 0,
     "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
     "sampled": 5,
@@ -23,18 +25,22 @@
     "repo": 709,
     "source_in_scope": 709
    },
-   "check_id": "ch-lexwork-bern-20261209T154718Z",
+   "check_id": "ch-lexwork-bern-20261210T001526Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": null,
-   "finished": "2026-12-09T15:49:32Z",
+   "finished": "2026-12-10T00:17:41Z",
    "flags": [
     {
-     "detail": "2 of 352 texts differ from the source",
+     "detail": "2 of 317 texts differ from the source",
      "flag": "verify-differ"
+    },
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
-   "gap": 6,
+   "gap": 18,
    "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 104 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "changed",
    "published": {
@@ -42,7 +48,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 113,
+   "requests": 114,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -54,7 +60,7 @@
    },
    "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
    "source": "lexwork-bern",
-   "started": "2026-12-09T15:47:18Z",
+   "started": "2026-12-10T00:15:26Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -78,7 +84,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 104,
-    "versions_checked": 352,
+    "versions_checked": 317,
     "versions_differ": 2
    }
   }
