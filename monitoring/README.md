@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:17 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 114 Adressen gelesen; 0 hinzugefügt, 0 geändert, 1 entfernt; Änderungen gefunden; 18 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`, `audit-disagrees`.
+**Letzte Prüfung:** 2026-12-11 15:06 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Bern: Systematische Sammlung (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | täglich | 2026-12-10 00:17 UTC | Änderungen gefunden | beobachtet |
+| [Bern: Systematische Sammlung (www.belex.sites.be.ch)](https://www.belex.sites.be.ch/) | `<act>/` | täglich | 2026-12-10 00:17 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-bern-20261211t150627z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-bern-20261211t140639z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-bern-20261211t130645z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:06](checks/2026-12.md#ch-lexwork-bern-20261211t120658z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-bern-20261211t112128z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-bern-20261211t100634z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-bern-20261211t090634z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-bern-20261211t052900z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:15](checks/2026-12.md#ch-lexwork-bern-20261210t001526z) | lexwork-bern | 114 | 0 | 0 | 1 | 18 (0) | Änderungen gefunden `verify-differ` `audit-disagrees` | — |
 | [2026-12-09 15:47](checks/2026-12.md#ch-lexwork-bern-20261209t154718z) | lexwork-bern | 113 | 0 | 0 | 1 | 6 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-12-08 05:52](checks/2026-12.md#ch-lexwork-bern-20261208t055229z) | lexwork-bern | 112 | 0 | 0 | 1 | 6 (0) | Änderungen gefunden `verify-differ` | — |
