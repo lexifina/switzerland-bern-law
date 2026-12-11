@@ -1,92 +1,37 @@
 {
- "generated": "2026-12-10T00:53:53Z",
+ "generated": "2026-12-11T15:08:06Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [
-     "430.210.141.1: 94% of the held version's words found in the collection's PDF"
-    ],
-    "match_neither": 1,
-    "match_new": 4,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 104,
-    "current": 709,
-    "gone": 1,
-    "held": 710,
-    "not_at_source": 0,
-    "out_of_scope": 3,
-    "pending": 0,
-    "repo": 709,
-    "source_in_scope": 709
-   },
-   "check_id": "ch-lexwork-bern-20261210T001526Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-bern-20261211T150627Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
-   "error": null,
-   "finished": "2026-12-10T00:17:41Z",
-   "flags": [
-    {
-     "detail": "2 of 317 texts differ from the source",
-     "flag": "verify-differ"
-    },
-    {
-     "detail": "1 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
-    }
-   ],
-   "gap": 18,
-   "note": "www.belex.sites.be.ch: index of 712 acts (712 in force); held 710; 0 in force and in scope not held yet, 3 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 104 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "error": "RuntimeError: switzerland-bern-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:29Z",
+   "flags": [],
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 114,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [],
-    "removed": [
-     "152.040.2"
-    ]
+    "removed": []
    },
-   "snapshot": "712 entries, 712 in force (www.belex.sites.be.ch)",
+   "snapshot": null,
    "source": "lexwork-bern",
-   "started": "2026-12-10T00:15:26Z",
+   "started": "2026-12-11T15:06:27Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "841.311 (841-311-ev-elg): 2026-01-01",
-     "862.71-1 (862-71-1-ivse): 2020-06-01"
-    ],
-    "held": 710,
-    "method": "each act compared this check (104 of 710: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.belex.sites.be.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": false,
-    "swept": 104,
-    "versions_checked": 317,
-    "versions_differ": 2
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
