@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bern only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-16 15:06 UTC, Bern: systematic collection (www.belex.sites.be.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-17 15:06 UTC, Bern: systematic collection (www.belex.sites.be.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-17 15:06](checks/2026-12.md#ch-lexwork-bern-20261217t150635z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 14:07](checks/2026-12.md#ch-lexwork-bern-20261217t140709z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 13:06](checks/2026-12.md#ch-lexwork-bern-20261217t130639z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 12:06](checks/2026-12.md#ch-lexwork-bern-20261217t120630z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 11:06](checks/2026-12.md#ch-lexwork-bern-20261217t110638z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 10:08](checks/2026-12.md#ch-lexwork-bern-20261217t100807z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 09:21](checks/2026-12.md#ch-lexwork-bern-20261217t092105z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-17 05:29](checks/2026-12.md#ch-lexwork-bern-20261217t052901z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 15:06](checks/2026-12.md#ch-lexwork-bern-20261216t150628z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 14:06](checks/2026-12.md#ch-lexwork-bern-20261216t140636z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-16 13:06](checks/2026-12.md#ch-lexwork-bern-20261216t130629z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
