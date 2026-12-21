@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T16:52:32Z",
+ "generated": "2026-12-21T15:08:22Z",
  "latest": {
   "lexwork-bern|switzerland/bern/acts": {
-   "attempt": 4,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-bern-20261220T165038Z",
+   "check_id": "ch-lexwork-bern-20261221T150627Z",
    "commits": null,
    "corpus": "switzerland/bern/acts",
    "error": "RuntimeError: switzerland-bern-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-20T16:50:41Z",
+   "finished": "2026-12-21T15:06:30Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-bern",
-   "started": "2026-12-20T16:50:38Z",
+   "started": "2026-12-21T15:06:27Z",
    "unexplained": 0,
    "verify": null
   }
