@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Bern: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-20 16:50 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-21 15:06 UTC, Bern: Systematische Sammlung (www.belex.sites.be.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:06](checks/2026-12.md#ch-lexwork-bern-20261221t150627z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 14:06](checks/2026-12.md#ch-lexwork-bern-20261221t140634z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 13:06](checks/2026-12.md#ch-lexwork-bern-20261221t130627z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 12:06](checks/2026-12.md#ch-lexwork-bern-20261221t120632z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 11:06](checks/2026-12.md#ch-lexwork-bern-20261221t110627z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 10:06](checks/2026-12.md#ch-lexwork-bern-20261221t100625z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 09:09](checks/2026-12.md#ch-lexwork-bern-20261221t090919z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 08:09](checks/2026-12.md#ch-lexwork-bern-20261221t080933z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-21 05:19](checks/2026-12.md#ch-lexwork-bern-20261221t051941z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-20 16:50](checks/2026-12.md#ch-lexwork-bern-20261220t165038z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-20 12:18](checks/2026-12.md#ch-lexwork-bern-20261220t121822z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-20 09:06](checks/2026-12.md#ch-lexwork-bern-20261220t090640z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
