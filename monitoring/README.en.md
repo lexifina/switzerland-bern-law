@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Bern only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:07 UTC, Bern: systematic collection (www.belex.sites.be.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:24 UTC, Bern: systematic collection (www.belex.sites.be.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-bern-20261226t212438z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-bern-20261223t080918z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-bern-20261223t051956z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-bern-20261222t150658z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-bern-20261222t140936z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-bern-20261222t130915z) | lexwork-bern | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,10 +125,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:46](checks/2026-11.md#ch-lexwork-bern-20261129t054619z) | lexwork-bern | 314 | 0 | 3 | 1 | 7 (0) | changes found | — |
 | [2026-11-28 05:55](checks/2026-11.md#ch-lexwork-bern-20261128t055529z) | lexwork-bern | 216 | 0 | 1 | 1 | 4 (0) | changes found | — |
 | [2026-11-27 05:58](checks/2026-11.md#ch-lexwork-bern-20261127t055815z) | lexwork-bern | 306 | 0 | 0 | 1 | 1 (0) | changes found `audit-disagrees` | — |
-| [2026-11-26 06:02](checks/2026-11.md#ch-lexwork-bern-20261126t060233z) | lexwork-bern | 226 | 62 | 0 | 1 | 15 (0) | changes found | [97](https://github.com/lexifina/switzerland-bern-law/compare/95ad4ca483cf...670e281fe74d) |
-| [2026-11-25 06:18](checks/2026-11.md#ch-lexwork-bern-20261125t061813z) | lexwork-bern | 416 | 208 | 4 | 1 | 82 (0) | changes found | [245](https://github.com/lexifina/switzerland-bern-law/compare/ad98aa0d0025...92f647c8e433) |
-| [2026-11-24 14:40](checks/2026-11.md#ch-lexwork-bern-20261124t144009z) | lexwork-bern | 227 | 208 | 2 | 1 | 213 (0) | the check failed | — |
-| [2026-11-24 11:58](checks/2026-11.md#ch-lexwork-bern-20261124t115847z) | lexwork-bern | 403 | 208 | 4 | 1 | 218 (0) | the check failed | — |
 
 ## Check it yourself
 
